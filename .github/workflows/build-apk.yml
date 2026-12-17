@@ -47,7 +47,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: ${{ env.PROJECT_DIR }}
-        run: npm install
+        run: npm install && npm install --no-save typescript
 
       - name: Prepare Android
         working-directory: ${{ env.PROJECT_DIR }}
